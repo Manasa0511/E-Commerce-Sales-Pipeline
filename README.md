@@ -188,5 +188,6 @@ Customer name is allowed to be empty according to the project specification.
 ## Author
 
 **Manasa**
-GitHub: 
+GitHub: https://github.com/Manasa0511
+LinkedIn: https://www.linkedin.com/in/maruvada-manasa/
 
